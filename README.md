@@ -239,43 +239,6 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone <repository-url>
-cd covid-Xray-finetuning
-```
-
-Create a virtual environment:
-
-```bash
-python -m venv covid_xray
-```
-
-Activate it:
-
-### Windows
-
-```bash
-covid_xray\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash
-source covid_xray/bin/activate
-```
-
-Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
 ## Future Improvements
 
 - Support additional lung diseases
